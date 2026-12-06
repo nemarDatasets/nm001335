@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Event onset relative to the start of the stimulus-aligned EEG recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Stimulus presentation window aligned via StimTrack audio cross-correlation (align_data.py)",
+    "Levels": {
+      "attended_story": "Attended English audiobook narrative segment (starts at 1.0 s in babble-noise runs and 0.0 s in clean/competing-speaker runs)",
+      "babble_background": "Speech-shaped babble background noise window (starts 1.0 s before and ends 1.0 s after the story in lb, mb, and hb runs)"
+    }
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 1000.0 Hz"
+  }
+}

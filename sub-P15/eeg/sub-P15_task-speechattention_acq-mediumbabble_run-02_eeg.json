@@ -1,0 +1,21 @@
+{
+  "TaskName": "speechattention",
+  "TaskDescription": "English audiobook in medium-level speech-shaped babble noise (SNR -1.4 dB; 1 s leading and trailing babble).",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "actiCHamp / actiCAP 64-channel",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "PO4 physical reference (ground on right earlobe; Zenodo 7086209)",
+  "EEGGround": "Right earlobe",
+  "EEGPlacementScheme": "10-20 system (63 active scalp channels; PO4 used as physical reference)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 162.794,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS conversion of all 432 unprocessed 1000 Hz 63-channel English speech-attention EEG runs across all 18 participants from Zenodo 10.5281/zenodo.7778289 (Etard et al., 2019, NeuroImage 10.1016/j.neuroimage.2019.06.029) with verbatim Imperial College Research Ethics Committee approval and 4-file derivatives/neuralreport QC.

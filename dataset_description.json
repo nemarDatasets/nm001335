@@ -1,0 +1,26 @@
+{
+  "Name": "EEG Dataset for 'Decoding of selective attention to continuous speech from the human auditory brainstem response' and 'Neural Speech Tracking in the Theta and in the Delta Frequency Band Differentially Encode Clarity and Comprehension of Speech in Noise'.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Octave Etard",
+    "Tobias Reichenbach"
+  ],
+  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite Etard et al. (2019, NeuroImage 200:1-11, https://doi.org/10.1016/j.neuroimage.2019.06.029), Etard & Reichenbach (2019, J. Neurosci. 39:5750-5759), and Zenodo https://doi.org/10.5281/zenodo.7778289.",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.7778289",
+      "URL": "https://doi.org/10.5281/zenodo.7778289"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2019.06.029",
+    "https://doi.org/10.5281/zenodo.7086209",
+    "https://doi.org/10.5281/zenodo.7778289"
+  ],
+  "EthicsApprovals": [
+    "All participants provided written informed consent. The experimental procedures were approved by the Imperial College Research Ethics Committee."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier for the 18 English-session participants in session_info.json"
+  },
+  "upstream_hdf5": {
+    "Description": "Source HDF5 file inside Zenodo 10.5281/zenodo.7778289 eeg.zip"
+  }
+}
