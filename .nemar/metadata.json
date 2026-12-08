@@ -1,10 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG Dataset for 'Decoding of selective attention to continuous speech from the human auditory brainstem response' and 'Neural Speech Tracking in the Theta and in the Delta Frequency Band Differentially Encode Clarity and Comprehension of Speech in Noise'.",
+  "description": "Unprocessed continuous 63-channel scalp EEG recordings from 18 healthy adult native English speakers listening to English audiobooks. Conditions include quiet, speech in babble noise at three signal-to-noise ratios, and two-talker selective attention to a male or female narrator. The dataset comprises 432 runs (about 20.6 hours) recorded at Imperial College London. It supports research on neural tracking of continuous speech and on auditory brainstem decoding of selective attention.",
+  "methods_description": "EEG was recorded unfiltered at 1000 Hz with a 64-electrode Brain Products actiCAP/actiCHamp system, referenced to PO4 with ground on the right earlobe. Each participant completed six listening conditions (clean, low/medium/high babble, and attend-male or attend-female competing speakers), with four story parts per condition. Stimulus onsets were aligned by cross-correlating the recorded audio StimTrack with the stimulus.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Octave Etard": {},
     "Tobias Reichenbach": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "speech in noise"
+    },
+    {
+      "term": "selective attention"
+    },
+    {
+      "term": "auditory brainstem response"
+    },
+    {
+      "term": "continuous speech"
+    },
+    {
+      "term": "neural speech tracking"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.7778289",
@@ -32,14 +57,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG Dataset for 'Decoding of selective attention to continuous speech from the human auditory brainstem response' and 'Neural Speech Tracking in the Theta and in the Delta Frequency Band Differentially Encode Clarity and Comprehension of Speech in Noise'.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "17.39 GB (866 files)"
   ],
@@ -50,34 +72,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Unprocessed continuous 63-channel scalp EEG recordings from 18 healthy native English-speaking adults listening to audiobooks in quiet, in speech-in-babble-noise at three SNR levels, and in a two-talker selective-attention paradigm. The dataset comprises 432 runs (about 20.6 hours) recorded at Imperial College London. It supports research on neural tracking of continuous speech, auditory brainstem responses, and the effects of attention and noise on speech comprehension.",
-  "methods_description": "EEG was acquired unfiltered at 1000 Hz with a 64-electrode 10-20 Brain Products actiCAP/actiCHamp system, referenced at PO4 with ground on the right earlobe. Each participant completed six English listening conditions (clean, low/medium/high babble noise, and attention to the male or female of two competing speakers) across four story parts. Recordings were aligned to stimulus onset through cross-correlation with a recorded audio channel and converted to BrainVision format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "selective attention"
-    },
-    {
-      "term": "auditory brainstem response"
-    },
-    {
-      "term": "speech in noise"
-    },
-    {
-      "term": "neural speech tracking"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    }
-  ],
-  "source_hash": "d4dba499800b86c8fbce8170b58e437a07292639875c2f711d113e450dc23513"
+  "source_hash": "9c3488fdd6877ab18d3d3adf2c27ab638609d2af1d37147a4dd450fe8dd41f28"
 }
